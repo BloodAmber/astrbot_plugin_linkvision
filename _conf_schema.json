@@ -1,0 +1,14 @@
+{
+  "direct": {"type":"bool","default":false,"description":"也解析本轮直接发送的链接（默认仅引用）"},
+  "bili": {"type":"bool","default":true,"description":"B站视频、动态与专栏"},
+  "xhs": {"type":"bool","default":true,"description":"小红书笔记"},
+  "web": {"type":"bool","default":true,"description":"抖音、知乎、公众号的公开分享页"},
+  "images": {"type":"int","default":6,"description":"图文最多附图数（0–9，视频最多一张封面，纯文本模型设为 0）"},
+  "comments": {"type":"int","default":5,"description":"评论上限（0–20，按可见评论点赞数排序）"},
+  "chars": {"type":"int","default":6000,"description":"正文字符上限（200–20000）"},
+  "timeout": {"type":"int","default":8,"description":"本次解析总时限（2–30 秒）"},
+  "ttl_hours": {"type":"int","default":24,"description":"成功结果缓存小时数（0–168，0 关闭）"},
+  "cache_mb": {"type":"int","default":200,"description":"解析结果内存缓存上限 MiB（0–512，0 关闭）"},
+  "bili_cookie": {"type":"string","default":"","description":"可选 B站 Cookie，仅发送至 B站网页和 API，默认匿名"},
+  "xhs_cookie": {"type":"string","default":"","description":"可选 小红书 Cookie，仅发送至 www.xiaohongshu.com，默认匿名"}
+}

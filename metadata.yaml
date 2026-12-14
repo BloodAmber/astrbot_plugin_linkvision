@@ -1,0 +1,7 @@
+name: astrbot_plugin_linkvision
+display_name: LinkVision · 引用读卡
+desc: 引用时读取分享卡片的图文、视频封面与热门评论，静默补充本轮模型输入。
+author: BloodAmber
+version: v1.0.0
+repo: https://github.com/BloodAmber/astrbot_plugin_linkvision
+astrbot_version: ">=4.28.2"
